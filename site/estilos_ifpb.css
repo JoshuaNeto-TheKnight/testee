@@ -100,8 +100,8 @@
 }
 
 hr {
-    width: 245px;
-    border-color: green;
+    width: 210px;
+    border: 1px solid green;
 }
 
 #unidade_academica {
